@@ -1,0 +1,9 @@
+- The experience parser used the last number, excluding valid fresher ranges.
+- City aliases and duplicate keys were case-sensitive.
+- Duplicate URLs retained analytics parameters such as `utm_source`.
+- `min_years` now uses the first (lowest) number in an experience range.
+- City names and aliases are normalized case-insensitively.
+- Duplicate detection normalizes company, title, city, and tracking-free URL.
+- Added `search()` with fresher, city, and title filters, newest first.
+- Added FastAPI `GET /jobs?city=Pune&q=analyst` and `/health` endpoints.
+- No original tests or dataset records were changed.
